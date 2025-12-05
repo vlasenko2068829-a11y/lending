@@ -1,0 +1,8 @@
+.page-suptitle {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 24px;
+    color: #fff;
+    max-width: 446px;
+    margin-top: 46px
+}

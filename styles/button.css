@@ -1,0 +1,24 @@
+.primary-btn {
+    border: 1px solid #efa35a;
+    padding: 15px 30px;
+    background: #efa359;
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 18px;
+    color: #fff;
+    cursor: pointer
+}
+
+.primary-btn-borderless {
+    background: rgba(239, 163, 89, 0);
+    border: 1px solid #efa35a;
+    color: var(--font-color);
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    display: inline-block;
+}
+
+.primary-btn--transparent {
+    background: #353535b0
+}

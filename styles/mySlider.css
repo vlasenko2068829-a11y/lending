@@ -1,0 +1,34 @@
+.mySwiper {
+    width: 100%;
+    padding-bottom: 40px
+}
+
+.mySwiper .swiper-slide {
+    transition: opacity .3s ease
+}
+
+.mySwiper .swiper-slide:not(.swiper-slide-active) {
+    opacity: .5
+}
+
+.mySwiper img {
+    width: 100%;
+    height: 572px;
+    border-radius: 8px;
+    object-fit: cover
+}
+
+.mySwiper .swiper-pagination {
+    margin-top: 10px;
+}
+
+.mySwiper .swiper-pagination-bullet {
+    width: 50px;
+    height: 10px;
+    border-radius: unset;
+    margin: -10px 10px !important;
+}
+
+.mySwiper .swiper-pagination-bullet-active {
+    background: var(--accent-color)
+}

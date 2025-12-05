@@ -1,0 +1,16 @@
+.page-title {
+    font-family: var(--second-family);
+    font-weight: 500;
+    font-size: 30px;
+    color: #fff;
+    display: flex;
+    flex-direction: column
+}
+
+.page-title span {
+    font-family: var(--second-family);
+    font-weight: 800;
+    font-size: 150px;
+    line-height: 113px;
+    color: #efa359
+}
